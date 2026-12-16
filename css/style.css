@@ -774,3 +774,320 @@ h1 span {
     }
 
 }
+
+
+
+/* =====================================
+   DAY 2 - SERVICES PAGE
+===================================== */
+
+/* Services Introduction */
+
+.services-intro {
+    padding-bottom: 35px;
+}
+
+
+/* Services Section */
+
+.services-section {
+    padding: 20px 0 90px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+
+/* Service Card */
+
+.service-card {
+    background-color: #202020;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s ease;
+    border: 1px solid #303030;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: #ff6b00;
+    box-shadow: 0 10px 30px rgba(255, 107, 0, 0.12);
+}
+
+
+/* Service Image */
+
+.service-image {
+    height: 230px;
+    overflow: hidden;
+}
+
+.service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+.service-card:hover .service-image img {
+    transform: scale(1.08);
+}
+
+
+/* Service Content */
+
+.service-content {
+    padding: 25px;
+    position: relative;
+}
+
+.service-icon {
+    width: 55px;
+    height: 55px;
+    background-color: #ff6b00;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    margin-bottom: 18px;
+}
+
+.service-icon i {
+    font-size: 23px;
+    color: #ffffff;
+}
+
+.service-content h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.service-content p {
+    color: #aaaaaa;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+
+/* Service Link */
+
+.service-link {
+    color: #ff6b00;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.service-link i {
+    margin-left: 6px;
+    transition: 0.3s;
+}
+
+.service-link:hover {
+    color: #ffffff;
+}
+
+.service-link:hover i {
+    transform: translateX(5px);
+}
+
+
+/* =====================================
+   DAY 2 - TRAINERS PAGE
+===================================== */
+
+/* Trainers Introduction */
+
+.trainers-intro {
+    padding-bottom: 35px;
+}
+
+
+/* Trainers Section */
+
+.trainers-section {
+    padding: 20px 0 90px;
+}
+
+.trainers-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+
+/* Trainer Card */
+
+.trainer-card {
+    background-color: #202020;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #303030;
+    transition: 0.3s ease;
+}
+
+.trainer-card:hover {
+    transform: translateY(-8px);
+    border-color: #ff6b00;
+    box-shadow: 0 10px 30px rgba(255, 107, 0, 0.12);
+}
+
+
+/* Trainer Image */
+
+.trainer-image {
+    height: 270px;
+    position: relative;
+    overflow: hidden;
+}
+
+.trainer-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+.trainer-card:hover .trainer-image img {
+    transform: scale(1.08);
+}
+
+
+/* Trainer Social Icons */
+
+.trainer-social {
+    position: absolute;
+    bottom: 15px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    opacity: 0;
+    transition: 0.3s ease;
+}
+
+.trainer-card:hover .trainer-social {
+    opacity: 1;
+}
+
+.trainer-social a {
+    width: 35px;
+    height: 35px;
+    background-color: #ff6b00;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.trainer-social a:hover {
+    background-color: #ffffff;
+    color: #ff6b00;
+}
+
+
+/* Trainer Content */
+
+.trainer-content {
+    padding: 23px 18px;
+    text-align: center;
+}
+
+.trainer-content h3 {
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.trainer-role {
+    color: #ff6b00;
+    font-size: 12px;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.trainer-content p {
+    color: #aaaaaa;
+    font-size: 12px;
+    line-height: 1.8;
+    min-height: 85px;
+}
+
+
+/* Trainer Experience */
+
+.trainer-experience {
+    color: #dddddd;
+    font-size: 11px;
+    margin: 15px 0;
+}
+
+.trainer-experience i {
+    color: #ff6b00;
+    margin-right: 5px;
+}
+
+
+/* Trainer Button */
+
+.trainer-btn {
+    font-size: 11px;
+    padding: 10px 15px;
+    width: 100%;
+}
+
+
+/* =====================================
+   DAY 2 - RESPONSIVE DESIGN
+===================================== */
+
+
+/* Tablet */
+
+@media (max-width: 992px) {
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .trainers-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .trainers-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .service-image {
+        height: 220px;
+    }
+
+    .trainer-image {
+        height: 300px;
+    }
+
+    .trainer-content p {
+        min-height: auto;
+    }
+
+}
