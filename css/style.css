@@ -1091,3 +1091,798 @@ h1 span {
     }
 
 }
+
+
+
+/* =====================================
+   DAY 3 - MEMBERSHIP PAGE
+===================================== */
+
+/* Membership Introduction */
+
+.membership-intro {
+    padding-bottom: 35px;
+}
+
+
+/* Membership Plans Section */
+
+.plans-section {
+    padding: 20px 0 90px;
+}
+
+.plans-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    align-items: stretch;
+}
+
+
+/* Plan Card */
+
+.plan-card {
+    background-color: #202020;
+    border: 1px solid #383838;
+    border-radius: 10px;
+    padding: 35px 25px;
+    text-align: center;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+.plan-card:hover {
+    transform: translateY(-8px);
+    border-color: #ff6b00;
+    box-shadow: 0 10px 30px rgba(255, 107, 0, 0.12);
+}
+
+
+/* Popular Plan */
+
+.popular-plan {
+    border: 2px solid #ff6b00;
+    transform: scale(1.03);
+}
+
+.popular-plan:hover {
+    transform: scale(1.03) translateY(-8px);
+}
+
+.popular-badge {
+    position: absolute;
+    top: -16px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #ff6b00;
+    color: #ffffff;
+    padding: 7px 20px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+
+/* Plan Header */
+
+.plan-header i {
+    font-size: 35px;
+    color: #ff6b00;
+    margin-bottom: 15px;
+}
+
+.plan-header h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.plan-header p {
+    color: #aaaaaa;
+    font-size: 12px;
+}
+
+
+/* Plan Price */
+
+.plan-price {
+    margin: 25px 0;
+    padding: 20px 0;
+    border-top: 1px solid #393939;
+    border-bottom: 1px solid #393939;
+}
+
+.plan-price h2 {
+    font-size: 37px;
+    color: #ff6b00;
+    margin-bottom: 0;
+}
+
+.plan-price span {
+    color: #aaaaaa;
+    font-size: 13px;
+}
+
+
+/* Plan Features */
+
+.plan-features {
+    list-style: none;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.plan-features li {
+    padding: 11px 0;
+    border-bottom: 1px solid #333333;
+    font-size: 12px;
+    color: #dddddd;
+}
+
+.plan-features li i {
+    color: #ff6b00;
+    margin-right: 10px;
+}
+
+.plan-features li.not-included {
+    color: #777777;
+}
+
+.plan-features li.not-included i {
+    color: #777777;
+}
+
+
+/* Plan Button */
+
+.plan-btn {
+    width: 100%;
+}
+
+
+/* =====================================
+   DAY 3 - MEMBERSHIP BENEFITS
+===================================== */
+
+.benefits-section {
+    background-color: #191919;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.benefit-card {
+    background-color: #252525;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.benefit-card:hover {
+    transform: translateY(-6px);
+    background-color: #303030;
+}
+
+.benefit-card i {
+    color: #ff6b00;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.benefit-card h3 {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.benefit-card p {
+    color: #aaaaaa;
+    font-size: 12px;
+}
+
+
+/* =====================================
+   DAY 3 - FAQ SECTION
+===================================== */
+
+.faq-container {
+    max-width: 800px;
+    margin: auto;
+}
+
+.faq-item {
+    background-color: #202020;
+    padding: 23px 25px;
+    margin-bottom: 15px;
+    border-left: 3px solid #ff6b00;
+    border-radius: 5px;
+}
+
+.faq-item h3 {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.faq-item p {
+    font-size: 13px;
+    color: #aaaaaa;
+}
+
+
+/* =====================================
+   DAY 3 - REGISTRATION PAGE
+===================================== */
+
+.registration-container {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: start;
+    gap: 50px;
+}
+
+
+/* Registration Information */
+
+.registration-info {
+    padding-top: 25px;
+}
+
+.registration-info > p:not(.section-subtitle) {
+    color: #aaaaaa;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+.registration-feature {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 27px;
+}
+
+.registration-feature > i {
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+    background-color: #ff6b00;
+    color: #ffffff;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.registration-feature h3 {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.registration-feature p {
+    font-size: 12px;
+    color: #aaaaaa;
+}
+
+
+/* Registration Form Wrapper */
+
+.registration-form-wrapper {
+    background-color: #202020;
+    padding: 35px;
+    border-radius: 10px;
+    border: 1px solid #383838;
+}
+
+.registration-form-wrapper > h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.form-subtitle {
+    color: #aaaaaa;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+
+/* Form Layout */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 48px;
+    padding: 0 13px;
+    background-color: #151515;
+    border: 1px solid #454545;
+    border-radius: 5px;
+    color: #ffffff;
+    outline: none;
+    font-family: inherit;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.form-group input::placeholder {
+    color: #777777;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #ff6b00;
+    box-shadow: 0 0 0 2px rgba(255, 107, 0, 0.12);
+}
+
+
+/* Form Validation */
+
+.form-group input.invalid,
+.form-group select.invalid {
+    border-color: #ff4444;
+}
+
+.form-group input.valid,
+.form-group select.valid {
+    border-color: #28a745;
+}
+
+.error-message {
+    display: block;
+    color: #ff5555;
+    font-size: 11px;
+    margin-top: 6px;
+    min-height: 14px;
+}
+
+
+/* Terms and Conditions */
+
+.terms-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0 5px;
+}
+
+.terms-group input {
+    accent-color: #ff6b00;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.terms-group label {
+    font-size: 11px;
+    color: #cccccc;
+    cursor: pointer;
+}
+
+
+/* Submit Button */
+
+.submit-btn {
+    width: 100%;
+    cursor: pointer;
+    font-family: inherit;
+    margin-top: 18px;
+}
+
+.submit-btn i {
+    margin-left: 8px;
+}
+
+
+/* Success Message */
+
+.success-message {
+    display: none;
+    background-color: rgba(40, 167, 69, 0.12);
+    border: 1px solid #28a745;
+    color: #65df83;
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* Form Note */
+
+.form-note {
+    color: #888888;
+    font-size: 10px;
+    margin-top: 18px;
+    text-align: center;
+}
+
+
+/* =====================================
+   DAY 3 - TABLET RESPONSIVENESS
+===================================== */
+
+@media (max-width: 992px) {
+
+    .plans-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 35px;
+    }
+
+    .popular-plan {
+        transform: none;
+    }
+
+    .popular-plan:hover {
+        transform: translateY(-8px);
+    }
+
+    .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .registration-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+}
+
+
+/* =====================================
+   DAY 3 - MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 600px) {
+
+    .plans-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .plan-card {
+        padding: 30px 22px;
+    }
+
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .registration-form-wrapper {
+        padding: 22px 16px;
+    }
+
+    .registration-form-wrapper > h2 {
+        font-size: 21px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .registration-container {
+        gap: 25px;
+    }
+
+    .faq-item {
+        padding: 18px;
+    }
+
+}
+
+
+
+/* =====================================
+   DAY 4 - CONTACT PAGE
+===================================== */
+
+.contact-banner {
+    background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
+        url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600")
+        center/cover no-repeat;
+}
+
+.contact-section {
+    background: #111;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 40px;
+    align-items: start;
+    margin-top: 45px;
+}
+
+.contact-info,
+.contact-form-container {
+    background: #1c1c1c;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+.contact-info h3,
+.contact-form-container h3 {
+    color: #fff;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.contact-description,
+.contact-form-container > p {
+    color: #aaa;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.contact-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.contact-icon {
+    min-width: 48px;
+    height: 48px;
+    background: #ff5e14;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-size: 19px;
+}
+
+.contact-info-item h4 {
+    color: #fff;
+    margin-bottom: 7px;
+}
+
+.contact-info-item p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.contact-social {
+    margin-top: 30px;
+}
+
+.contact-social h4 {
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.contact-social-links {
+    display: flex;
+    gap: 12px;
+}
+
+.contact-social-links a {
+    width: 40px;
+    height: 40px;
+    background: #333;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.contact-social-links a:hover {
+    background: #ff5e14;
+    transform: translateY(-4px);
+}
+
+/* Contact Form */
+
+.contact-form-container .form-group {
+    margin-bottom: 20px;
+}
+
+.contact-form-container label {
+    display: block;
+    color: #fff;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.contact-form-container input,
+.contact-form-container select,
+.contact-form-container textarea {
+    width: 100%;
+    padding: 13px 15px;
+    background: #292929;
+    border: 1px solid #444;
+    border-radius: 6px;
+    color: #fff;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.contact-form-container input:focus,
+.contact-form-container select:focus,
+.contact-form-container textarea:focus {
+    border-color: #ff5e14;
+}
+
+.contact-form-container select option {
+    background: #292929;
+}
+
+.contact-form-container textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contact-form-container input::placeholder,
+.contact-form-container textarea::placeholder {
+    color: #888;
+}
+
+.contact-form-container .error-message {
+    display: block;
+    color: #ff6b6b;
+    font-size: 12px;
+    margin-top: 6px;
+    min-height: 14px;
+}
+
+.contact-form-container input.invalid,
+.contact-form-container select.invalid,
+.contact-form-container textarea.invalid {
+    border-color: #ff4d4d;
+}
+
+.contact-form-container input.valid,
+.contact-form-container select.valid,
+.contact-form-container textarea.valid {
+    border-color: #28a745;
+}
+
+.contact-submit-btn {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.contact-submit-btn i {
+    margin-left: 8px;
+}
+
+.contact-form-container .success-message {
+    display: none;
+    background: #183d25;
+    color: #8be0a5;
+    padding: 14px;
+    border-radius: 6px;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+/* Map */
+
+.map-section {
+    background: #151515;
+    padding: 70px 0;
+}
+
+.map-container {
+    overflow: hidden;
+    border-radius: 12px;
+    border: 2px solid #ff5e14;
+}
+
+/* =====================================
+   MOBILE NAVIGATION
+===================================== */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* Responsive Contact Page */
+
+@media (max-width: 992px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: 15px;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: 100%;
+        background: #1c1c1c;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+        gap: 18px;
+        z-index: 1000;
+        border-top: 2px solid #ff5e14;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-menu a {
+        width: 100%;
+    }
+
+    .nav-btn {
+        margin-left: auto;
+    }
+
+    .contact-info,
+    .contact-form-container {
+        padding: 25px 20px;
+    }
+
+    .contact-info h3,
+    .contact-form-container h3 {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-btn {
+        padding: 10px 14px;
+        font-size: 12px;
+    }
+
+    .menu-toggle {
+        font-size: 22px;
+        margin-left: 10px;
+    }
+
+    .contact-container {
+        gap: 25px;
+    }
+
+    .map-container iframe {
+        height: 300px;
+    }
+}
+
